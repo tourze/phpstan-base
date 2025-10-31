@@ -1,0 +1,26 @@
+services:
+    -
+        class: Tourze\PHPStanBase\Testing\ExceptionTestMustInheritPHPUnitTestCaseRule
+        tags:
+            - phpstan.rules.rule
+    -
+        class: Tourze\PHPStanBase\Testing\RequireCoversClassInsteadOfCoversDefaultClassRule
+        tags:
+            - phpstan.rules.rule
+    -
+        class: Tourze\PHPStanBase\Testing\RequireCoversClassForNonAbstractTestCaseRule
+        tags:
+            - phpstan.rules.rule
+    -
+        class: Tourze\PHPStanBase\Testing\ForbidAddToAssertionCountRule
+        tags:
+            - phpstan.rules.rule
+
+    -
+        class: Tourze\PHPStanBase\Testing\ForbidRunInSeparateProcessesOnTestCaseRule
+        tags:
+            - phpstan.rules.rule
+
+rules:
+    - Tourze\PHPStanBase\CodeStyle\DocCommentBeforeAttributeRule
+    - Tourze\PHPStanBase\Testing\RequireCoversClassForConcreteTestCaseRule

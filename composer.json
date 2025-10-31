@@ -1,0 +1,29 @@
+{
+  "name": "tourze/phpstan-base",
+  "description": "",
+  "type": "library",
+  "homepage": "https://github.com/tourze/phpstan-base",
+  "license": "MIT",
+  "require": {
+    "composer-runtime-api": "^2.0"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.1",
+    "phpunit/phpunit": "^11.5",
+    "tourze/phpunit-base": "1.*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Tourze\\PHPStanBase\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tourze\\PHPStanBase\\Tests\\": "tests/",
+      "Tourze\\PHPStanBase\\Tests\\Data\\": "tests/Fixtures/"
+    }
+  },
+  "extra": {
+    "release-version": "0.1.*"
+  }
+}
